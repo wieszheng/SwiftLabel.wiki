@@ -1,4 +1,5 @@
 ## btw生命周期
+```
 ' 获取数据源当前数据
 Dim currentData
 currentData = Format.NamedSubStrings("text").Value
@@ -51,3 +52,4 @@ End If
 Set file = Nothing
 Set fso = Nothing
 
+```
